@@ -1,0 +1,12 @@
+{
+  "name": "tviy-hid-lab10-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "start": "vite --host 0.0.0.0"
+  },
+  "devDependencies": {
+    "vite": "8.4.1"
+  }
+}
