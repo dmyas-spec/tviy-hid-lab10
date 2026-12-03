@@ -38,4 +38,4 @@
 
 StackBlitz після публікації репозиторію: https://stackblitz.com/github/dmyas-spec/tviy-hid-lab10/tree/main/prototype?file=index.html
 
-Актуальні підтвердження запуску та публікації — у docs/prototype-status.md. Налаштування Vercel підготовлено, але наявність конфігурації сама собою не означає успішний деплой.
+Актуальні підтвердження запуску та публікації — у docs/prototype-status.md. Опублікований повний сайт: https://tviy-hid-lab10.vercel.app.
